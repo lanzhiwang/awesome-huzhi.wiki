@@ -185,7 +185,18 @@ $
 
 
 ## Linux网络常见工具
-
+* ifconfig
+* ping
+* netstat
+* nslookup
+* dig
+* finger
+* lsof
+* 网络相关配置
+	* 网卡
+	* hostname
+	* /etc/hosts
+	* DNS
 
 ## Linux进程相关信息
 ```bash
