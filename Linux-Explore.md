@@ -124,31 +124,32 @@ $
 ```
 
 ### 综合参数
-ubuntu@mongos-01:/$ vmstat 1 4
+```bash
+$ vmstat 1 4
 procs -----------memory---------- ---swap-- -----io---- -system-- ------cpu-----
  r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st
  1  0      0 16032004   4792  38312    0    0    30    11  122  357  0  0 97  2  0
  0  0      0 16031996   4792  38312    0    0     0     0  497 1403  1  0 99  0  0
  0  0      0 16032120   4792  38344    0    0     0     8  458 1341  0  0 100  0  0
  0  0      0 16032152   4792  38344    0    0     0     0  394 1303  0  0 100  0  0
-ubuntu@mongos-01:/$
-ubuntu@mongos-01:/$ uname -a
+$
+$ uname -a
 Linux mongos-01 3.13.0-92-generic #139-Ubuntu SMP Tue Jun 28 20:42:26 UTC 2016 x86_64 x86_64 x86_64 GNU/Linux
-ubuntu@mongos-01:/$ uname -r
+$ uname -r
 3.13.0-92-generic
-ubuntu@mongos-01:/$ file /sbin/init
+$ file /sbin/init
 /sbin/init: ELF 64-bit LSB  shared object, x86-64, version 1 (SYSV), dynamically linked (uses shared libs), for GNU/Linux 2.6.24, BuildID[sha1]=7a4c688d009fc1f06ffc692f5f42ab09e68582b2, stripped
-ubuntu@mongos-01:/$ ls -lF / | grep lib64
+$ ls -lF / | grep lib64
 drwxr-xr-x   2 root root  4096 May 26 18:03 lib64/
-ubuntu@mongos-01:/$
-ubuntu@mongos-01:/$ lsb_release -a
+$
+$ lsb_release -a
 No LSB modules are available.
 Distributor ID:    Ubuntu
 Description:    Ubuntu 14.04.4 LTS
 Release:    14.04
 Codename:    trusty
-ubuntu@mongos-01:/$
-ubuntu@mongos-01:/$ lsmod
+$
+$ lsmod
 Module                  Size  Used by
 dm_crypt               23177  0
 kvm_intel             143187  0
@@ -165,8 +166,8 @@ ablk_helper            13597  1 aesni_intel
 cryptd                 20359  2 aesni_intel,ablk_helper
 psmouse               106692  0
 floppy                 69418  0
-ubuntu@mongos-01:/$
-ubuntu@mongos-01:/$ lspci
+$
+$ lspci
 00:00.0 Host bridge: Intel Corporation 440FX - 82441FX PMC [Natoma] (rev 02)
 00:01.0 ISA bridge: Intel Corporation 82371SB PIIX3 ISA [Natoma/Triton II]
 00:01.1 IDE interface: Intel Corporation 82371SB PIIX3 IDE [Natoma/Triton II]
@@ -177,11 +178,5 @@ ubuntu@mongos-01:/$ lspci
 00:04.0 SCSI storage controller: Red Hat, Inc Virtio block device
 00:05.0 SCSI storage controller: Red Hat, Inc Virtio block device
 00:06.0 Unclassified device [00ff]: Red Hat, Inc Virtio memory balloon
-ubuntu@mongos-01:/$
-
-
-
-
-Linux杂命令
-sudo service --status-all
-sudo a2enmod headers
+$
+```
