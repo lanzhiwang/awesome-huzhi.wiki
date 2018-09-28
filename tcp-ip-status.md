@@ -86,3 +86,12 @@ This is a state where socket is waiting for the application to execute close()
 CLOSE_WAIT is not something that can be configured where as TIME_WAIT can be set through tcp_time_wait_interval (The attribute tcp_close_wait_interval has nothing to do with close_wait state and this was renamed to tcp_time_wait_interval starting from Solaris 7)
 A socket can be in CLOSE_WAIT state indefinitely until the application closes it. 
 Faulty scenarios would be like filedescriptor leak, server not being execute close() on socket leading to pile up of close_wait sockets. (At java level, this manifests as "Too many open files" error) 
+
+tcp connect process
+![]()
+
+tcp disconnect process
+![]()
+
+
+
