@@ -188,3 +188,55 @@ $
 
 
 ## Linux进程相关信息
+```bash
+# ps -ef | grep python
+root      6747     1  0 Sep06 ?        00:00:00 python manage.py runserver 0.0.0.0:8090
+root      6751  6747  1 Sep06 ?        10:25:10 /usr/local/bin/python manage.py runserver 0.0.0.0:8090
+# 
+# ll /proc/6751
+total 0
+dr-xr-xr-x  2 root root 0 Sep 28 19:30 attr
+-rw-r--r--  1 root root 0 Sep 28 19:30 autogroup
+-r--------  1 root root 0 Sep 28 19:30 auxv
+-r--r--r--  1 root root 0 Sep 28 19:30 cgroup
+--w-------  1 root root 0 Sep 28 19:30 clear_refs
+-r--r--r--  1 root root 0 Sep 28 19:21 cmdline
+-rw-r--r--  1 root root 0 Sep 28 19:30 comm
+-rw-r--r--  1 root root 0 Sep 28 19:30 coredump_filter
+-r--r--r--  1 root root 0 Sep 28 19:30 cpuset
+lrwxrwxrwx  1 root root 0 Sep 28 19:30 cwd -> /opt/pscms_appmonitor_staticanalysis/scanos_web
+-r--------  1 root root 0 Sep 28 19:30 environ
+lrwxrwxrwx  1 root root 0 Sep 28 19:30 exe -> /usr/local/bin/python2.7
+dr-x------  2 root root 0 Sep 28 19:30 fd
+dr-x------  2 root root 0 Sep 28 19:30 fdinfo
+-r--------  1 root root 0 Sep 28 19:30 io
+-rw-------  1 root root 0 Sep 28 19:30 limits
+-rw-r--r--  1 root root 0 Sep 28 19:30 loginuid
+-r--r--r--  1 root root 0 Sep 28 19:30 maps
+-rw-------  1 root root 0 Sep 28 19:30 mem
+-r--r--r--  1 root root 0 Sep 28 19:30 mountinfo
+-r--r--r--  1 root root 0 Sep 28 19:30 mounts
+-r--------  1 root root 0 Sep 28 19:30 mountstats
+dr-xr-xr-x  6 root root 0 Sep 28 19:30 net
+dr-x--x--x  2 root root 0 Sep 28 19:30 ns
+-r--r--r--  1 root root 0 Sep 28 19:30 numa_maps
+-rw-r--r--  1 root root 0 Sep 28 19:30 oom_adj
+-r--r--r--  1 root root 0 Sep 28 19:30 oom_score
+-rw-r--r--  1 root root 0 Sep 28 19:30 oom_score_adj
+-r--r--r--  1 root root 0 Sep 28 19:30 pagemap
+-r--r--r--  1 root root 0 Sep 28 19:30 personality
+lrwxrwxrwx  1 root root 0 Sep 28 19:30 root -> /
+-rw-r--r--  1 root root 0 Sep 28 19:30 sched
+-r--r--r--  1 root root 0 Sep 28 19:30 schedstat
+-r--r--r--  1 root root 0 Sep 28 19:30 sessionid
+-r--r--r--  1 root root 0 Sep 28 19:30 smaps
+-r--r--r--  1 root root 0 Sep 28 19:30 stack
+-r--r--r--  1 root root 0 Sep 28 12:40 stat
+-r--r--r--  1 root root 0 Sep 28 19:30 statm
+-r--r--r--  1 root root 0 Sep 28 19:21 status
+-r--r--r--  1 root root 0 Sep 28 19:30 syscall
+dr-xr-xr-x 14 root root 0 Sep 28 19:30 task
+-r--r--r--  1 root root 0 Sep 28 19:30 wchan
+# 
+
+```
