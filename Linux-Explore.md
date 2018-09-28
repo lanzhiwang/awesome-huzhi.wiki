@@ -1,22 +1,3 @@
-## Linux运维常见工具
-* dmesg
-* FIO
-* free
-* iostat
-* ipert
-* mpstat
-* nmon
-* pidstat
-* sar
-* top
-* uptime
-* vmstat
-* gdb
-* mtrace
-* strace
-* fdisk
-
-
 ## 了解Linux服务器
 
 ### CPU
@@ -163,6 +144,27 @@ $ lspci
 00:01.1 IDE interface: Intel Corporation 82371SB PIIX3 IDE [Natoma/Triton II]
 $
 ```
+
+## Linux运维常见工具
+* dmesg
+* FIO
+* free
+* iostat
+* ipert
+* mpstat
+* nmon
+* pidstat
+* sar
+* top
+* uptime
+* vmstat
+* gdb
+* mtrace
+* strace
+* fdisk
+
+
 ## Linux网络常见工具
+
 
 ## Linux进程相关信息
