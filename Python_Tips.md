@@ -39,3 +39,32 @@ $
 20 10
 >>> 
 ```
+
+### 比较操作和逻辑and
+```
+>>> n = 10
+>>> result = 1 < n < 20
+>>> print result
+True
+>>> 
+>>> result = 1 >= n < 20
+>>> print result
+False
+>>> 
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
