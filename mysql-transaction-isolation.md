@@ -88,7 +88,6 @@ commit;
 
 rollback;
 
+# 修改数据行命令如下：
+update account set balance = balance - 50 where id =1;
 ```
-
-
-
