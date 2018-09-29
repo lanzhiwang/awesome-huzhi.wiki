@@ -89,14 +89,35 @@ select * from multi_row where row_id < 5 order by age
 >>> 
 ```
 
-### 
+### 语句执行结果
+```
+>>> 1 + 2
+3
+>>> _
+3
+>>> print _
+3
+>>> 
 ```
 
+### 列表和字符串反转
 ```
-
-### 
-```
-
+>>> testList = [1, 2, 3]
+>>> print testList
+[1, 2, 3]
+>>> 
+>>> testList = testList[::-1]
+>>> print testList
+[3, 2, 1]
+>>> 
+>>> testStr = "qwertyuiop"
+>>> print testStr
+qwertyuiop
+>>> 
+>>> testStr = testStr[::-1]
+>>> print testStr
+poiuytrewq
+>>> 
 ```
 
 ### 
