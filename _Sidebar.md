@@ -4,13 +4,29 @@
 
 * Python
 
+	* [bottle框架UML类图](https://github.com/lanzhiwang/awesome-huzhi/wiki/learn_bottle)
+
+	* [Python 小技巧](https://github.com/lanzhiwang/awesome-huzhi/wiki/Python_Tips)
+
+	* [SQLAlchemy-example](https://github.com/lanzhiwang/awesome-huzhi/wiki/SQLAlchemy-example)
+
 * Linux
 
+	* [free命令输出说明](https://github.com/lanzhiwang/awesome-huzhi/wiki/free-output-explanation)
+
+	* [了解 Linux 服务器](https://github.com/lanzhiwang/awesome-huzhi/wiki/Linux-Explore)
+
+	* [linux 负载说明](https://github.com/lanzhiwang/awesome-huzhi/wiki/linux-load-explanation)
+
 * MySQL
+
+	* [MySQL事务隔离级别](https://github.com/lanzhiwang/awesome-huzhi/wiki/mysql-transaction-isolation)
 
 * Component
 
 * 分布式
+
+	*[拜占庭问题](https://github.com/lanzhiwang/awesome-huzhi/wiki/The_Byzantine_General_Problem)
 
 * PHP
 
@@ -19,6 +35,8 @@
 * Android 逆向
 
 * 计算机基础
+
+	* [TCP/IP协议状态](https://github.com/lanzhiwang/awesome-huzhi/wiki/tcp-ip-status)
 
 * JavaScript
 
