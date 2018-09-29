@@ -1,3 +1,5 @@
+- [Python拼接字符串的方法](#Python拼接字符串的方法)
+
 - [启动下载服务器](#启动下载服务器)
 
 - [将字符串转为json](#将字符串转为json)
@@ -17,6 +19,39 @@
 - [语句执行结果](#语句执行结果)
 
 - [列表和字符串反转](#列表和字符串反转)
+
+### Python拼接字符串的方法
+```
+>>> s = 'Hello' + ' ' + 'World' + '!'
+>>> print s
+Hello World!
+>>> 
+>>> strlist = ['Hello', ' ', 'World', '!']
+>>> print ''.join(strlist)
+Hello World!
+>>> 
+>>> s = '{} {}!'.format('Hello','World')
+>>> print s
+Hello World!
+>>> 
+>>> s = '%s %s!' % ('Hello', 'World')
+>>> print s
+Hello World!
+>>> 
+>>> s = (
+... 'hello'
+... ' '
+... 'world'
+... '!')
+>>> print s
+hello world!
+>>> 
+>>> from string import Template
+>>> s = Template('${s1} ${s2}!') 
+>>> print s.safe_substitute(s1='Hello', s2='World!')
+Hello World!!
+>>> 
+```
 
 ### 启动下载服务器
 ```
