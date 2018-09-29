@@ -27,3 +27,15 @@ Traceback (most recent call last):
 ImportError: No module named numpy
 $ 
 ```
+
+### 变量互换
+```
+>>> x, y = 10, 20
+>>> print x, y
+10 20
+>>> 
+>>> y, x = x, y
+>>> print x, y
+20 10
+>>> 
+```
