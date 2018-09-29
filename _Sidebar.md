@@ -1,3 +1,7 @@
+* Awesome huzhi
+
+	* [get starts](https://github.com/lanzhiwang/awesome-huzhi/wiki)
+
 * Python
 
 * Linux
