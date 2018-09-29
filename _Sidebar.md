@@ -1,6 +1,6 @@
 * Awesome huzhi
 
-	* [get starts](https://github.com/lanzhiwang/awesome-huzhi/wiki)
+	* [Getting Started](https://github.com/lanzhiwang/awesome-huzhi/wiki)
 
 * Python
 
