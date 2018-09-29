@@ -18,3 +18,12 @@ $ echo '{"job":"developer", "name":"lanzhiwang"}' | python -m json.tool
 }
 $ 
 ```
+
+### 检查第三方库是否正确安装
+```
+$ python -c "import numpy"
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: No module named numpy
+$ 
+```
