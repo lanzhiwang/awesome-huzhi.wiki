@@ -1,3 +1,17 @@
+
+
+- [事务隔离级别测试准备工作]()
+
+- [读未提交(read-uncommitted)]()
+
+- [不可重复读(read-committed)]()
+
+- [可重复读(repeatable-read)]()
+
+- [串行化(serializable)]()
+
+
+### 事务隔离级别测试准备工作
 ```bash
 # 数据库准备
 mysql> use test_transaction
@@ -91,3 +105,19 @@ rollback;
 # 修改数据行命令如下：
 update account set balance = balance - 50 where id =1;
 ```
+
+### 读未提交(read-uncommitted)
+
+![](https://github.com/lanzhiwang/awesome-huzhi/blob/master/images/mysql/1-read-uncommitted.svg)
+
+### 不可重复读(read-committed)
+
+![](https://github.com/lanzhiwang/awesome-huzhi/blob/master/images/mysql/2-read-committed.svg)
+
+### 可重复读(repeatable-read)
+
+![](https://github.com/lanzhiwang/awesome-huzhi/blob/master/images/mysql/3-repeatable-read.svg)
+
+### 串行化(serializable)
+
+![](https://github.com/lanzhiwang/awesome-huzhi/blob/master/images/mysql/4-serializable.svg)
