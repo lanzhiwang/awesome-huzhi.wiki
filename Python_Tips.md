@@ -60,9 +60,24 @@ False
 >>> 
 ```
 
-### 
+### 多行字符串
 ```
-
+>>> multiStr = """select * from multi_row
+... where row_id < 5
+... order by age"""
+>>> 
+>>> print multiStr
+select * from multi_row
+where row_id < 5
+order by age
+>>> 
+>>> multiStr = ("select * from multi_row "
+... "where row_id < 5 "
+... "order by age")
+>>> 
+>>> print multiStr
+select * from multi_row where row_id < 5 order by age
+>>> 
 ```
 
 ### 
