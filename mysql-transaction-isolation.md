@@ -1,17 +1,4 @@
 ```bash
-
-
-
-
-
-
-
-update account set balance = balance - 50 where id =1;
-
-select * from account;
-
-
-
 # 数据库准备
 mysql> use test_transaction
 Database changed
@@ -100,7 +87,6 @@ start transaction;
 commit;
 
 rollback;
-
 
 ```
 
