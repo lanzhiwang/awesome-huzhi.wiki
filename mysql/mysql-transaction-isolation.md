@@ -2,9 +2,9 @@
 
 - [事务隔离级别测试准备工作](#事务隔离级别测试准备工作)
 
-- [读未提交(read-uncommitted)](读未提交read-uncommitted)
+- [读未提交(read-uncommitted)](#读未提交read-uncommitted)
 
-- [不可重复读(read-committed)](不可重复读read-committed)
+- [不可重复读(read-committed)](#不可重复读read-committed)
 
 - [可重复读(repeatable-read)](#可重复读repeatable-read)
 
