@@ -80,9 +80,13 @@ select * from multi_row where row_id < 5 order by age
 >>> 
 ```
 
-### 
+### 解包
 ```
-
+>>> testList = [1, 2, 3]
+>>> x, y, z = testList
+>>> print x, y, z
+1 2 3
+>>> 
 ```
 
 ### 
