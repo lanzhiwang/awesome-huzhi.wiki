@@ -1,27 +1,25 @@
-# Awesome huzhi
+* Python
 
-## Python
+* Linux
 
-## Linux
+* MySQL
 
-## MySQL
+* Component
 
-## Component
+* 分布式
 
-## 分布式
+* PHP
 
-## PHP
+* go
 
-## go
+* Android 逆向
 
-## Android 逆向
+* 计算机基础
 
-## 计算机基础
+* JavaScript
 
-## JavaScript
+* Internet Awesome
 
-## Internet Awesome
+* Other
 
-## Other
-
-## Book
+* Book
