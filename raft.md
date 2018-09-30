@@ -69,7 +69,7 @@ TODO
 
 1. `Client 向集群 Leader 节点提交数据 v=3 (此时 Leader 节点可能宕机，无法接受数据)` - 对一致性没有影响
 2. Leader 节点接收数据，标记数据为未提交状态 v=3 Uncommitted
-3. `Leader 节点向 Follower 节点复制数据，等待 Follower 节点的响应 (此时 Leader 节点可能宕机，无法向 Follower 节点复制数据)` - 重新选举，强制原来的 Leader 同步新的 Leader 数据，并且所有的 Follower 节点都可以参加选举
+3. `Leader 节点向 Follower 节点复制数据，等待 Follower 节点的响应 (此时 Leader 节点可能宕机，无法向 Follower 节点复制数据)` - 重新选举，强制原来的 Leader 同步新的 Leader 数据，并且所有的 Follower 节点都可以参加选举，此时 Follower 节点有可能有未提交的数据 v=3 Uncommitted，也有可能没有数据
 4. Follower 节点接收数据，标记数据为未提交状态 v=3 Uncommitted
 5. `Follower 节点向 Leader 节点发送响应，确认数据已接收 (此时 Leader 节点可能宕机，无法接受 Follower 节点的响应)` - 重新选举，强制原来的 Leader 同步新的 Leader 数据，并且只有拥有最新数据的 Follower 节点可以参加选举
 6. `Leader 节点接收 Follower 节点的响应后，标记数据为提交状态 v=3 committed，Leader 节点向 Client 发送响应，确认数据已接收 (此时 Leader 节点可能宕机，无法向 Client 发送响应)` - 重新选举，强制原来的 Leader 同步新的 Leader 数据，并且只有拥有最新数据的 Follower 节点可以参加选举
