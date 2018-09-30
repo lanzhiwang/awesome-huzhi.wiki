@@ -62,6 +62,8 @@ Raft 协议强依赖 Leader 节点的可用性来确保集群数据的一致性�
 7. Leader 节点向 Follower 节点发送通知告诉 Follower 节点数据为提交状态
 8. Follower 节点接收通知后修改数据状态为提交状态 `v=3 committed`
 
+## 导致系统无法对外提供服务的情况
+TODO
 
 ## Leader 节点宕机对一致性的影响
 
@@ -73,8 +75,6 @@ Raft 协议强依赖 Leader 节点的可用性来确保集群数据的一致性�
 6. Leader 节点接收 Follower 节点的响应后，标记数据为提交状态 `v=3 committed`，Leader 节点向 Client 发送响应，确认数据已接收 (<font color=#ff00>此时 Leader 节点可能宕机</font>，无法向 Client 发送响应)
 7. Leader 节点向 Follower 节点发送通知告诉 Follower 节点数据为提交状态 (<font color=#ff00>此时 Leader 节点可能宕机</font>，无法向 Follower 节点发送通知)
 8. Follower 节点接收通知后修改数据状态为提交状态 `v=3 committed`
-
-## 导致系统无法对外提供服务的情况
 
 在对外提供服务的过程中，Leader 节点可能在任意阶段宕机，Raft 协议需要在服务中断后进行恢复和保持数据的一致性。
 在不同阶段Leader宕机会产生不同的后果，恢复和保持数据一致性的方法也不一样，具体如下：
