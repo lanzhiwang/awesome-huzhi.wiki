@@ -57,6 +57,34 @@ Hello World!!
 
 ### python中字典合并的四种方法
 ```
+>>> d1 = {"user": "lilei", "pwd": "123456"}
+>>> d2 = {"host": "127.0.0.1", "port": 10010}
+>>> d3 = dict(d1.items() + d2.items())
+>>> print d3 
+{'host': '127.0.0.1', 'pwd': '123456', 'user': 'lilei', 'port': 10010}
+>>> 
+>>> d1 = {"user": "lilei", "pwd": "123456"}
+>>> d2 = {"host": "127.0.0.1", "port": 10010}
+>>> d3 = {}
+>>> d3.update(d1)
+>>> d3.update(d2)
+>>> print d3 
+{'host': '127.0.0.1', 'pwd': '123456', 'user': 'lilei', 'port': 10010}
+>>> 
+>>> d1 = {"user": "lilei", "pwd": "123456"}
+>>> d2 = {"host": "127.0.0.1", "port": 10010}
+>>> d3 = dict(d1, **d2)
+>>> print d3 
+{'host': '127.0.0.1', 'pwd': '123456', 'user': 'lilei', 'port': 10010}
+>>> 
+# python3
+>>> d1 = {"user": "lilei", "pwd": "123456"}
+>>> d2 = {"host": "127.0.0.1", "port": 10010}
+>>> d3 = {**d1, **d2}
+>>> print(d3)
+{'user': 'lilei', 'pwd': '123456', 'host': '127.0.0.1', 'port': 10010}
+>>> 
+
 ```
 
 ### 启动下载服务器
