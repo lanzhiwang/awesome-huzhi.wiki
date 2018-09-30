@@ -28,6 +28,8 @@
 
 	*[拜占庭问题](https://github.com/lanzhiwang/awesome-huzhi/wiki/The_Byzantine_General_Problem)
 
+        *[raft协议](https://github.com/lanzhiwang/awesome-huzhi/wiki/raft)
+
 * PHP
 
 * go
