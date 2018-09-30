@@ -38,7 +38,7 @@
 
 * Android 逆向
 
-	* [命令行构建 APK 文件](https://github.com/lanzhiwang/awesome-huzhi/wiki/apk-build)
+	* [命令行构建 APK 文件](https://github.com/lanzhiwang/apk-Dynamic-Analysis/blob/master/apk_build.md)
 
 * 计算机基础
 
