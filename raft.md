@@ -65,13 +65,13 @@ Raft 协议强依赖 Leader 节点的可用性来确保集群数据的一致性�
 
 ## Leader 节点宕机对一致性的影响
 
-1. Client 向集群 Leader 节点提交数据 `v=3` (此时 Leader 节点可能宕机，无法接受数据)
+1. Client 向集群 Leader 节点提交数据 `v=3` (`此时 Leader 节点可能宕机`，无法接受数据)
 2. Leader 节点接收数据，标记数据为未提交状态 `v=3 Uncommitted`
-3. Leader 节点向 Follower 节点复制数据，等待 Follower 节点的响应 (此时 Leader 节点可能宕机，无法向 Follower 节点复制数据)
+3. Leader 节点向 Follower 节点复制数据，等待 Follower 节点的响应 (`此时 Leader 节点可能宕机`，无法向 Follower 节点复制数据)
 4. Follower 节点接收数据，标记数据为未提交状态 `v=3 Uncommitted`
-5. Follower 节点向 Leader 节点发送响应，确认数据已接收 (此时 Leader 节点可能宕机，无法接受 Follower 节点的响应)
-6. Leader 节点接收 Follower 节点的响应后，标记数据为提交状态 `v=3 committed`，Leader 节点向 Client 发送响应，确认数据已接收 (此时 Leader 节点可能宕机，无法向 Client 发送响应)
-7. Leader 节点向 Follower 节点发送通知告诉 Follower 节点数据为提交状态 (此时 Leader 节点可能宕机，无法向 Follower 节点发送通知)
+5. Follower 节点向 Leader 节点发送响应，确认数据已接收 (`此时 Leader 节点可能宕机`，无法接受 Follower 节点的响应)
+6. Leader 节点接收 Follower 节点的响应后，标记数据为提交状态 `v=3 committed`，Leader 节点向 Client 发送响应，确认数据已接收 (`此时 Leader 节点可能宕机`，无法向 Client 发送响应)
+7. Leader 节点向 Follower 节点发送通知告诉 Follower 节点数据为提交状态 (`此时 Leader 节点可能宕机`，无法向 Follower 节点发送通知)
 8. Follower 节点接收通知后修改数据状态为提交状态 `v=3 committed`
 
 
