@@ -7,6 +7,8 @@
 - [Leader 对一致性的影响](#)
 
 ## raft 角色
+在一个实现 raft 协议的集群或者组织中有三种角色，如下图所示：
+
 ![](https://github.com/lanzhiwang/awesome-huzhi/blob/master/images/raft/raft_01.png)
 
 ## raft Leader 选举
