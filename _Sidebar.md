@@ -30,6 +30,8 @@
 
 	* [raft协议](https://github.com/lanzhiwang/awesome-huzhi/wiki/raft)
 
+	* [分布式文件系统选型要考虑的问题](https://github.com/lanzhiwang/awesome-huzhi/wiki/distributed-file-system)
+
 * PHP
 
 * go
