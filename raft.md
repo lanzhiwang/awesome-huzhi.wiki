@@ -2,6 +2,8 @@
 
 - [raft Leader 选举](#)
 
+- [raft 过程](#)
+
 - [Leader 对一致性的影响](#)
 
 ## raft 角色
