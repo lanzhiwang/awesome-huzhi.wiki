@@ -11,6 +11,10 @@
 
 ![](https://github.com/lanzhiwang/awesome-huzhi/blob/master/images/raft/raft_01.png)
 
+* Leader(领袖)
+* Follower(群众)
+* Candidate(候选人)
+
 ## raft Leader 选举
 ![](https://github.com/lanzhiwang/awesome-huzhi/blob/master/images/raft/raft_02.png)
 
