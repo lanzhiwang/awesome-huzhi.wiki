@@ -14,7 +14,7 @@
 ## Raft 角色和触发选举过程的机制
 在一个实现 raft 协议的集群中有三种角色，如下图所示：
 
-![](./images/raft/raft_01.png)
+![](https://github.com/lanzhiwang/awesome-huzhi/blob/master/images/raft/raft_01.png)
 
 * Leader(领袖)
 * Follower(群众)
@@ -43,12 +43,12 @@ term
 
 
 ## raft Leader 选举过程
-![](./images/raft/raft_02.png)
+![](https://github.com/lanzhiwang/awesome-huzhi/blob/master/images/raft/raft_02.png)
 
 ## raft 对外提供服务的过程
 Raft 协议强依赖 Leader 节点的可用性来确保集群数据的一致性。数据的流向只能从 Leader 节点向 Follower 节点转移。当 Client 向集群 Leader 节点提交数据后，Leader 节点接收到的数据处于未提交状态(`Uncommitted`)，接着 Leader 节点会并发向所有 Follower 节点`复制数据`并等待接收响应，`确保至少集群中超过半数节点已接收到数据`后再向 Client 确认数据已接收。一旦向 Client 发出数据接收 Ack 响应后，表明此时数据状态进入已提交(`Committed`)，Leader 节点再向 Follower 节点发通知告知该数据状态已提交。整个过程如下图所示：
 
-![](./images/raft/raft_03.png)
+![](https://github.com/lanzhiwang/awesome-huzhi/blob/master/images/raft/raft_03.png)
 
 1. Client 向集群 Leader 节点提交数据 `v=3`
 2. Leader 节点接收数据，标记数据为未提交状态 `v=3 Uncommitted`
@@ -65,37 +65,39 @@ Raft 协议强依赖 Leader 节点的可用性来确保集群数据的一致性�
 在不同阶段Leader宕机会产生不同的后果，恢复和保持数据一致性的方法也不一样，具体如下：
 
 1. Client 向 Leader 节点提交数据，但提交失败或者超时，如下图所示
-![](./images/raft/raft_04.png)
+![](https://github.com/lanzhiwang/awesome-huzhi/blob/master/images/raft/raft_04.png)
 此时客户端的数据没有发送到 Leader，Leader 节点宕机对一致性没有影响
 
 2. Client 向 Leader 节点提交数据，数据到达 Leader 节点，但 Leader 没有向 Follower 节点复制数据，如下图所示：
-![](./images/raft/raft_05.png)
+![](https://github.com/lanzhiwang/awesome-huzhi/blob/master/images/raft/raft_05.png)
 此时数据在 Leader 节点上处于为提交状态 `v=3 Uncommitted`。若 Leader 在这时宕机，数据处于未提交状态，Client 不会收到 Leader 的响应，Client 会认为提交失败或者超时，Client 可安全发起重试。
 Follower 节点上没有该数据，也没有收到 Leader 节点的心跳包，整个系统会触发选举过程，重新选举 Leader 节点。选举成功新的Leader节点后，Client 会重试向系统提交数据，整个过程恢复正常。
 原来的 Leader 节点恢复后作为 Follower 节点加入集群从新的 Leader 节点同步数据，强制保持和新 Leader 节点数据一致。(原来的 Leader 节点在新的选举过程中强制不能重新被选为 Leader 节点)
 经过上述过程后系统恢复正常，数据也保持了一致性。
 
 3. Client 向 Leader 节点提交数据，数据到达 Leader 节点，Leader 节点向`所有` Follower 节点复制数据，在Leader 节点没有接收到大多数 Follower 的响应之前 Leader 节点宕机，如下图所示：
-![](./images/raft/raft_06.png)
+![](https://github.com/lanzhiwang/awesome-huzhi/blob/master/images/raft/raft_06.png)
 此时数据在所有节点上都处于未提交状态 `v=3 Uncommitted`。重新选举出 Leader 节点后，在选举结束对外提供服务之前，所有的 Follower 节点向新的 Leader 节点发送响应，确认数据提交，数据在所有节点上都处于提交状态并保持一致性。
 由于 Client 没有接受到系统的响应，Client 无法确认数据是否提交成功，因此 Client 可重新提交数据。针对这种情况，Raft 要求系统实现幂等性，也就是要实现内部去重机制。
 
 4. Client 向 Leader 节点提交数据，数据到达 Leader 节点，Leader 节点向`部分` Follower 节点复制数据，在Leader 节点没有接收到大多数 Follower 的响应之前 Leader 节点宕机，如下图所示：
-![](./images/raft/raft_07.png)
+![](https://github.com/lanzhiwang/awesome-huzhi/blob/master/images/raft/raft_07.png)
 此时数据在 Follower 节点处于未提交状态 `v=3 Uncommitted` 并且部分 Follower 节点不存在该数据。Raft 协议要求投票只能投给拥有最新数据的节点。所以拥有最新数据的节点会被选为 Leader 再强制同步数据到 Follower，数据不会丢失并最终一致。
 
 5. 数据到达 Leader 节点，成功复制到 Follower 所有或多数节点，Leader 节点接收到大多数 Follower 节点的响应，数据在 Leader 节点处于已提交状态`v=3 committed`，在 Leader 向 Follower 节点发送数据提交状态之前，Leader 节点宕机，如下图所示：
-![](./images/raft/raft_08.png)
+![](https://github.com/lanzhiwang/awesome-huzhi/blob/master/images/raft/raft_08.png)
 此时数据在某些 Follower 节点上处于提交状态，在某些节点上处于未提交状态。重新选举只会选举拥有最新数据的节点为 Leader。选举成功后强制同步数据，和3、4的过程类似。
 
 6. 数据到达 Leader 节点，成功复制到 Follower 所有或多数节点，数据在所有节点都处于已提交状态，但还未响应 Client，如下图所示：
-![](./images/raft/raft_09.png)
+![](https://github.com/lanzhiwang/awesome-huzhi/blob/master/images/raft/raft_09.png)
 此时数据在集群内部处于一直状态，重新选举后对一致性没有影响。
 
 7. 网络分区导致的脑裂情况，出现双 Leader 节点，如下图所示：
-![](./images/raft/raft_10.png)
+![](https://github.com/lanzhiwang/awesome-huzhi/blob/master/images/raft/raft_10.png)
 网络分区将原先的 Leader 节点和 Follower 节点分隔开，Follower 收不到 Leader 的心跳将发起选举产生新的 Leader。这时就产生了双 Leader，原先的 Leader 独自在一个区，向它提交数据不可能复制到多数节点所以永远提交不成功。向新的 Leader 提交数据可以提交成功，网络恢复后旧的 Leader 发现集群中有更新任期（Term）的新 Leader 则自动降级为 Follower 并从新 Leader 处同步数据达成集群数据一致。
 
 [参考1](http://thesecretlivesofdata.com/raft/)
+
 [参考2](https://raft.github.io/)
+
 [参考3](https://www.cnblogs.com/mindwind/p/5231986.html)
