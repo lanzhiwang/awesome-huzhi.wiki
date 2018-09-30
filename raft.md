@@ -1,3 +1,10 @@
+- [raft 角色]()
+
+- [raft Leader 选举]()
+
+- [Leader 对一致性的影响]()
+
+
 ![](https://github.com/lanzhiwang/awesome-huzhi/blob/master/images/raft/raft_01.png)
 
 ![](https://github.com/lanzhiwang/awesome-huzhi/blob/master/images/raft/raft_02.png)
