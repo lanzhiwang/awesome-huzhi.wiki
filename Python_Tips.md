@@ -1,5 +1,7 @@
 - [python拼接字符串的方法](#python拼接字符串的方法)
 
+- [python中字典合并的四种方法](#python中字典合并的四种方法)
+
 - [启动下载服务器](#启动下载服务器)
 
 - [将字符串转为json](#将字符串转为json)
@@ -51,6 +53,10 @@ hello world!
 >>> print s.safe_substitute(s1='Hello', s2='World!')
 Hello World!!
 >>> 
+```
+
+### python中字典合并的四种方法
+```
 ```
 
 ### 启动下载服务器
