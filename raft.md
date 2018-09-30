@@ -96,8 +96,6 @@ Follower 节点上没有该数据，也没有收到 Leader 节点的心跳包，
 ![](https://github.com/lanzhiwang/awesome-huzhi/blob/master/images/raft/raft_10.png)
 网络分区将原先的 Leader 节点和 Follower 节点分隔开，Follower 收不到 Leader 的心跳将发起选举产生新的 Leader。这时就产生了双 Leader，原先的 Leader 独自在一个区，向它提交数据不可能复制到多数节点所以永远提交不成功。向新的 Leader 提交数据可以提交成功，网络恢复后旧的 Leader 发现集群中有更新任期（Term）的新 Leader 则自动降级为 Follower 并从新 Leader 处同步数据达成集群数据一致。
 
-[参考1](http://thesecretlivesofdata.com/raft/)
-
-[参考2](https://raft.github.io/)
-
-[参考3](https://www.cnblogs.com/mindwind/p/5231986.html)
+* [参考1](http://thesecretlivesofdata.com/raft/)
+* [参考2](https://raft.github.io/)
+* [参考3](https://www.cnblogs.com/mindwind/p/5231986.html)
