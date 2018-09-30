@@ -7,10 +7,13 @@
 ## raft 角色
 ![](https://github.com/lanzhiwang/awesome-huzhi/blob/master/images/raft/raft_01.png)
 
+## raft Leader 选举
 ![](https://github.com/lanzhiwang/awesome-huzhi/blob/master/images/raft/raft_02.png)
 
+## raft 过程
 ![](https://github.com/lanzhiwang/awesome-huzhi/blob/master/images/raft/raft_03.png)
 
+## Leader 对一致性的影响
 ![](https://github.com/lanzhiwang/awesome-huzhi/blob/master/images/raft/raft_04.png)
 
 ![](https://github.com/lanzhiwang/awesome-huzhi/blob/master/images/raft/raft_05.png)
