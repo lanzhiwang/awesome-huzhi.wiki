@@ -98,7 +98,8 @@ Follower 节点上没有该数据，也没有收到 Leader 节点的心跳包，
 
 7. 网络分区导致的脑裂情况，出现双 Leader 节点，如下图所示：
 ![](https://github.com/lanzhiwang/awesome-huzhi/blob/master/images/raft/raft_10.png)
-网络分区将原先的 Leader 节点和 Follower 节点分隔开，Follower 收不到 Leader 的心跳将发起选举产生新的 Leader。这时就产生了双 Leader，原先的 Leader 独自在一个区，向它提交数据不可能复制到多数节点所以永远提交不成功。向新的 Leader 提交数据可以提交成功，网络恢复后旧的 Leader 发现集群中有更新任期（Term）的新 Leader 则自动降级为 Follower 并从新 Leader 处同步数据达成集群数据一致。
+网络故障总是存在的，当由于网络原因导致 Leader 访问不到 Follower 时，Leader 由于不能将数据复制到大多数 Follower 节点，因此 Leader 也无法向 Client 发送接收响应。导致 Client 认为数据提交失败，系统处于不可用状态。另外，Follower 节点接收不到 Leader 节点的心跳包，Follower 节点在 `times out starts election` 时间后重新进行选举，这是系统中实际是有两个节点是 Leader 角色。
+新选举出来的 Leader 节点此时可以响应 Client 的请求。系统在 Client 看来是可用的。当网络故障排除或者消失后，原来的 Leader 节点重新加入集群，此时需要比较两个 Leader 节点的任期`Term`，拥有最新的`Term`的 Leader 节点继续充当 Leader 节点。一般来说后期选举出来的 Leader 节点拥有最新的`Term`。其他的 Leader 节点降级为 Follower 节点并从最新的 Leader 节点同步数据。最后数据保持了一致性。
 
 * [参考1](http://thesecretlivesofdata.com/raft/)
 * [参考2](https://raft.github.io/)
