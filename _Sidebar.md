@@ -38,6 +38,8 @@
 
 * Android 逆向
 
+* [命令行构建 APK 文件](https://github.com/lanzhiwang/awesome-huzhi/wiki/apk-build)
+
 * 计算机基础
 
 	* [TCP/IP协议状态](https://github.com/lanzhiwang/awesome-huzhi/wiki/tcp-ip-status)
