@@ -10,6 +10,8 @@
 
 	* [SQLAlchemy-example](https://github.com/lanzhiwang/awesome-huzhi/wiki/SQLAlchemy-example)
 
+    * [Python 源码阅读最佳实践](https://github.com/lanzhiwang/awesome-huzhi/wiki/Source-reading)
+
 * Linux
 
 	* [free命令输出说明](https://github.com/lanzhiwang/awesome-huzhi/wiki/free-output-explanation)
