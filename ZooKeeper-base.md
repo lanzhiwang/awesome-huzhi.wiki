@@ -25,6 +25,7 @@ srvr
 
 ```
 
+
 ### Zookeeper 群组(Ensemble)
 Zookeeper 集群被称为群组。Zookeeper 使用的是一致性协议，所以建议每个群组里应该包含奇数个节点（比如 3 个、5 个等），因为只有当群组里的大多数节点(也就是越定人数)处于可用状态，Zookeeper 才能处理外部的请求。也就是说，如果你有一个包含3个节点的群组，那么它允许一个节点失效。如果群组包含5个节点，那么它允许2个节点失效。
 
@@ -54,3 +55,42 @@ server.3=zoo3.example.com:2888:3888
 
 Notes：
 1. 群组节点个数的选择 -- 假设有一个包含 5 个节点的群组，如果要对群组做包括更换节点在内的配置更改，需要依次重启每一个节点。如果你的群组无战容忍多个节点失效，那么在进行群组维护时就会存在风险。不过，也不建议一个群组包含超过 7 个节点，因为Zookeeper 使用了一致性协议，节点过多会降低整个群组的性能。
+
+
+### 客户端脚本
+
+连接 Zookeeper 服务器
+```bash
+cd /usr/local/zookeeper/bin/
+sh zkCli.sh -server ip:port
+```
+
+创建
+```bash
+create [-s] [-e] path data acl
+-s 顺序节点
+-e 临时节点
+不添加 -s 或者 -e 表示创建持久节点
+acl 权限控制
+
+示例：
+create /zk-book 123
+```
+
+读取
+```bash
+# 列出指点节点下的所有子节点
+ls path [watch]
+# 获取指点节点的数据内容和属性信息
+get path [watch]
+```
+
+更新
+```bash
+set path data [version]
+```
+
+删除
+```bash
+delete path [version]
+```
