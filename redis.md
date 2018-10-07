@@ -96,4 +96,5 @@
 4. CacheCloud 管理系统
 5. Pika — 一个与 Redis 兼容的 NoSQL 数据库
 
-
+## 参考
+* [高可用Redis服务架构分析与搭建](http://www.cnblogs.com/xuning/p/8464625.html)
