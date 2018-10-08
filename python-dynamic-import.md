@@ -27,6 +27,8 @@ print(res.content)
 
 ## 动态导入示例
 ```python
+# bottle 框架使用的动态导入的方法
+
 class _ImportRedirect(object):
     def __init__(self, name, impmask):
         """ Create a virtual package that redirects imports (see PEP 302). """
