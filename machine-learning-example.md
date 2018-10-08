@@ -4,7 +4,7 @@
 
 * [利用 tensorflow 实现`逻辑回归`模型](https://github.com/lanzhiwang/awesome-huzhi/blob/master/machine_learning_example/02_logistic_regression.py)
 
-* [利用 tensorflow 构建`卷积神经网络`]()
+* [利用 tensorflow 构建`卷积神经网络CNN`]()
 
 #### 参考
 
