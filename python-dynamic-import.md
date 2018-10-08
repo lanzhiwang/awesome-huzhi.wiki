@@ -6,6 +6,7 @@
 
 #### 方法一：
 ```python
+# 使用内置的 __import__() 函数
 name = 'requests'
 
 aa = __import__(name)
@@ -17,6 +18,7 @@ print(r.content)
 
 #### 方法二：
 ```python
+# 使用 importlib 模块
 import importlib
 
 name="requests"
