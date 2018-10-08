@@ -4,10 +4,17 @@
 
 * [利用 tensorflow 实现`逻辑回归`模型](https://github.com/lanzhiwang/awesome-huzhi/blob/master/machine_learning_example/02_logistic_regression.py)
 
-* 利用 tensorflow 构建`卷积神经网络CNN`
+* 利用 tensorflow 构建`卷积神经网络(CNN)`
 
 	* [卷积神经网络训练mnist图像数据](https://github.com/lanzhiwang/awesome-huzhi/blob/master/machine_learning_example/convolutional_neural_networks/mnist_cnn.py)
 
+* 利用 tensorflow 构建`循环神经网络(RNN)`
+
+Notes：
+
+* 卷积神经网络(CNN) - CNN主要处理具有空间结构的数据，例如图片
+
+* 循环神经网络(RNN) - RNN主要处理序列数据
 
 #### 参考
 
