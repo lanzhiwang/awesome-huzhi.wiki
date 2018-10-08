@@ -24,3 +24,6 @@ aa = importlib.import_module(name)
 res = aa.get('http://www.baidu.com')
 print(res.content)
 ```
+
+## 动态导入示例
+
