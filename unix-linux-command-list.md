@@ -1,8 +1,10 @@
 ## unix/linux 命令列表及说明
 
-* 7z
+* 7z - 压缩率最高的文件存档程序
 
 * 7za
+# A file archiver with high compression ratio.
+# A standalone version of 7z with support for fewer archive types.
 
 * 7zr
 
