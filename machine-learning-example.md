@@ -10,6 +10,10 @@
 
 * 利用 tensorflow 构建`循环神经网络(RNN)`
 
+	* [演示 tf.scan 方法的功能](https://github.com/lanzhiwang/awesome-huzhi/blob/master/machine_learning_example/text_and_visualizations/scan_example.py)
+
+	* [实现初级的RNN网络](https://github.com/lanzhiwang/awesome-huzhi/blob/master/machine_learning_example/text_and_visualizations/vanilla_rnn_with_tfboard.py)
+
 Notes：
 
 * 卷积神经网络(CNN) - CNN主要处理具有空间结构的数据，例如图片
