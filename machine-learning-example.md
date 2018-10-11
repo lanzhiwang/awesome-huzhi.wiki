@@ -14,6 +14,8 @@
 
 	* [实现初级的RNN网络](https://github.com/lanzhiwang/awesome-huzhi/blob/master/machine_learning_example/text_and_visualizations/vanilla_rnn_with_tfboard.py)
 
+	* [使用 tensorflow 内置的函数创建RNN网络](https://github.com/lanzhiwang/awesome-huzhi/blob/master/machine_learning_example/text_and_visualizations/BasicRNNCell.py)
+
 Notes：
 
 * 卷积神经网络(CNN) - CNN主要处理具有空间结构的数据，例如图片
