@@ -5,8 +5,8 @@
 - [利用 TensorFlow 构建卷积神经网络CNN](#利用-tensorflow-构建卷积神经网络cnn)
 - [利用 TensorFlow 构建循环神经网络RNN](#利用-tensorflow-构建循环神经网络rnn)
     - [演示 tfscan 方法的功能](#演示-tfscan-方法的功能)
-    - [实现初级的Rnn网络](#实现初级的rnn网络)
-    - [使用 Tensorflow 内置的函数创建Rnn网络](#使用-tensorflow-内置的函数创建rnn网络)
+    - [实现初级的RNN网络](#实现初级的rnn网络)
+    - [使用 Tensorflow 内置的函数创建RNN网络](#使用-tensorflow-内置的函数创建rnn网络)
     - [实现 LSTM 网络模型](#实现-lstm-网络模型)
 - [参考](#参考)
 
