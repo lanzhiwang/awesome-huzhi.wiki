@@ -16,11 +16,14 @@
 
 	* [使用 tensorflow 内置的函数创建RNN网络](https://github.com/lanzhiwang/awesome-huzhi/blob/master/machine_learning_example/text_and_visualizations/BasicRNNCell.py)
 
+	* [实现 LSTM 网络模型]()
+
 Notes：
 
 * 卷积神经网络(CNN) - CNN主要处理具有空间结构的数据，例如图片
 
 * 循环神经网络(RNN) - RNN主要处理序列数据
+	* 长短期记忆(LSTM)
 
 #### 参考
 
