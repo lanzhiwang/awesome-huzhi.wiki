@@ -4,7 +4,13 @@
 
 * [利用 tensorflow 实现`逻辑回归`模型](https://github.com/lanzhiwang/awesome-huzhi/blob/master/machine_learning_example/02_logistic_regression.py)
 
-* 利用 tensorflow 构建`卷积神经网络(CNN)`
+* 利用 tensorflow 构建`卷积神经网络(CNN)
+
+    * 创建卷积神经网络基本步骤:
+        * 根据输入和期望输出的形式定义和初始化权重和偏差
+        * 定义步幅
+        * 填充卷积运算操作
+        * 添加激活函数
 
 	* [卷积神经网络训练mnist图像数据](https://github.com/lanzhiwang/awesome-huzhi/blob/master/machine_learning_example/convolutional_neural_networks/mnist_cnn.py)
 
