@@ -126,6 +126,8 @@ Notes：
 * 循环神经网络(RNN) - RNN主要处理序列数据
 	* 长短期记忆(LSTM)
 
+* 深度神经网络(DNN)
+
 #### 参考
 
 * [TensorFlow学习指南:深度学习系统构建详解](https://github.com/Hezi-Resheff/Oreilly-Learning-TensorFlow)
