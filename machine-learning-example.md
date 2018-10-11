@@ -8,6 +8,7 @@
     - [实现初级的RNN网络](#实现初级的rnn网络)
     - [使用 Tensorflow 内置的函数创建RNN网络](#使用-tensorflow-内置的函数创建rnn网络)
     - [实现 LSTM 网络模型](#实现-lstm-网络模型)
+- [使用 tensorflow.contrib.learn 实现线性回归模型](#使用-tensorflowcontriblearn-实现线性回归模型)
 - [参考](#参考)
 
 #### 利用 tensorflow 实现`线性回归`模型
