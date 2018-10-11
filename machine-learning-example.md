@@ -16,7 +16,7 @@
 
 	* [使用 tensorflow 内置的函数创建RNN网络](https://github.com/lanzhiwang/awesome-huzhi/blob/master/machine_learning_example/text_and_visualizations/BasicRNNCell.py)
 
-	* [实现 LSTM 网络模型]()
+	* [实现 LSTM 网络模型](https://github.com/lanzhiwang/awesome-huzhi/blob/master/machine_learning_example/text_and_visualizations/LSTM_supervised_embeddings.py)
 
 Notes：
 
