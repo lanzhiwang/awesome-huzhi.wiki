@@ -1,6 +1,5 @@
 ## 机器学习示例代码
 
-- [机器学习示例代码](#机器学习示例代码)
 - [利用 TensorFlow 实现线性回归模型](#利用-tensorflow-实现线性回归模型)
 - [利用 TensorFlow 实现逻辑回归模型](#利用-tensorflow-实现逻辑回归模型)
 - [利用 TensorFlow 构建卷积神经网络CNN](#利用-tensorflow-构建卷积神经网络cnn)
