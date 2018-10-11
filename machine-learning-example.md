@@ -71,10 +71,28 @@
 	* [演示 tf.scan 方法的功能](https://github.com/lanzhiwang/awesome-huzhi/blob/master/machine_learning_example/text_and_visualizations/scan_example.py)
 
 	* [实现初级的RNN网络](https://github.com/lanzhiwang/awesome-huzhi/blob/master/machine_learning_example/text_and_visualizations/vanilla_rnn_with_tfboard.py)
+	* 实现步骤：
+        * 处理数据输入
+        * 定义相关变量和占位符
+        * 使用 tf.scan() 方法实现RNN网络训练
+        * 将RNN网络训练结果馈入线性全连接
+        * 评估网络模型准确性
 
 	* [使用 tensorflow 内置的函数创建RNN网络](https://github.com/lanzhiwang/awesome-huzhi/blob/master/machine_learning_example/text_and_visualizations/BasicRNNCell.py)
+	* 实现步骤：
+        * 处理数据输入
+        * 定义相关变量和占位符
+        * 使用 tf.contrib.rnn.BasicRNNCell() 和 tf.nn.dynamic_rnn() 方法实现RNN网络训练
+        * 将RNN网络训练结果馈入线性全连接
+        * 评估网络模型准确性
 
 	* [实现 LSTM 网络模型](https://github.com/lanzhiwang/awesome-huzhi/blob/master/machine_learning_example/text_and_visualizations/LSTM_supervised_embeddings.py)
+	* 实现步骤：
+        * 处理数据输入
+        * 定义相关变量和占位符
+        * 使用 tf.contrib.rnn.BasicLSTMCell() 和 tf.nn.dynamic_rnn() 方法实现RNN网络训练
+        * 将RNN网络训练结果馈入线性全连接
+        * 评估网络模型准确性
 
 Notes：
 
