@@ -135,7 +135,7 @@
 
 #### 使用 tensorflow.contrib.learn 实现 DNN 分类器模型
 
-* [代码实现]()
+* [代码实现](https://github.com/lanzhiwang/awesome-huzhi/blob/master/machine_learning_example/abstractions/dnn_classifier.py)
 
 
 Notes：
