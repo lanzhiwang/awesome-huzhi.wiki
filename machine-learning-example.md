@@ -131,6 +131,12 @@
 
 * [代码实现](https://github.com/lanzhiwang/awesome-huzhi/blob/master/machine_learning_example/abstractions/linear_regression.py)
 
+
+#### 使用 tensorflow.contrib.learn 实现 DNN 分类器模型
+
+* [代码实现]()
+
+
 Notes：
 
 * 卷积神经网络(CNN) - CNN主要处理具有空间结构的数据，例如图片
