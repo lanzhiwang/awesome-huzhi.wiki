@@ -123,11 +123,11 @@
 #### 使用 tensorflow.contrib.learn 实现线性回归模型
 
 * 实现步骤：
-    1. 使用 learn.LinearRegressor()实例化线性回归模型，并提供关于数据表征和优化器类型的知识
+    1. 使用 learn.LinearRegressor() 实例化线性回归模型，并提供关于数据表征和优化器类型的知识
 
-    2. 使用.fit()对回归器regressor对象进行训练。向它传递协变量和目标变量，并设置步数和批量大小
+    2. 使用.fit() 对回归器regressor对象进行训练。向它传递协变量和目标变量，并设置步数和批量大小
 
-    3. 使用.evaluate()计算MSE
+    3. 使用.evaluate() 计算MSE
 
 * [代码实现]()
 
