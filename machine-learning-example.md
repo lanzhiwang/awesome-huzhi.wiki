@@ -129,7 +129,7 @@
 
     3. 使用.evaluate() 计算MSE
 
-* [代码实现]()
+* [代码实现](https://github.com/lanzhiwang/awesome-huzhi/blob/master/machine_learning_example/abstractions/linear_regression.py)
 
 Notes：
 
