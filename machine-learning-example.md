@@ -10,6 +10,7 @@
     - [实现 LSTM 网络模型](#实现-lstm-网络模型)
 - [使用 tensorflow.contrib.learn 实现线性回归模型](#使用-tensorflowcontriblearn-实现线性回归模型)
 - [使用 tensorflow.contrib.learn 实现 DNN 分类器模型](#使用-tensorflowcontriblearn-实现-dnn-分类器模型)
+- [TensorFlow 分布式](#tensorflow-分布式)
 - [参考](#参考)
 
 #### 利用 tensorflow 实现`线性回归`模型
@@ -136,6 +137,13 @@
 #### 使用 tensorflow.contrib.learn 实现 DNN 分类器模型
 
 * [代码实现](https://github.com/lanzhiwang/awesome-huzhi/blob/master/machine_learning_example/abstractions/dnn_classifier.py)
+
+
+#### TensorFlow 分布式
+
+* 分布式 TensorFlow 基本要素：
+
+* [代码实现](https://github.com/lanzhiwang/awesome-huzhi/tree/master/machine_learning_example/distributed_tensorflow)
 
 
 Notes：
