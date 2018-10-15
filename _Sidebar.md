@@ -72,6 +72,8 @@
 
 	* [代码学习](https://github.com/lanzhiwang/awesome-huzhi/wiki/machine-learning-example)
 
+	* [机器学习常见算法](https://github.com/lanzhiwang/awesome-huzhi/wiki/Machine-learning-common-algorithm)
+
 * 计算机基础
 
 	* [TCP/IP协议状态](https://github.com/lanzhiwang/awesome-huzhi/wiki/tcp-ip-status)
