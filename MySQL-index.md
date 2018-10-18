@@ -39,3 +39,4 @@
 
 * [MySQL的索引_02](https://mp.weixin.qq.com/s?__biz=MzIxNTQ3NDMzMw==&mid=2247483718&idx=1&sn=4681f6ef312774f4a0a5f6bfb06c862a&chksm=979688b4a0e101a2d182cb37861d6b74ccbe61c1df9effba8da68e9c701701d20872d50429aa&mpshare=1&scene=23&srcid=1016Ux9T0MBReI5kldTjb0jo#rd)
 
+* [MySQL](http://mp.weixin.qq.com/mp/homepage?__biz=MzIxNTQ3NDMzMw==&hid=1&sn=30e3ee8b9f6b3bb3b15ee8981b78903a&scene=18#wechat_redirect)
