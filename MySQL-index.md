@@ -1,11 +1,14 @@
+## MySQL索引
 
-InnoDB记录存储结构
+- [MySQL索引](#mysql索引)
 
-InnoDB数据页结构
+- [InnoDB记录存储结构](#innodb记录存储结构)
 
-MySQL的索引基础
+- [InnoDB数据页结构](#innodb数据页结构)
 
-MySQL的索引使用方法
+- [MySQL索引基础](#mysql索引基础)
+
+- [MySQL索引使用方法](#mysql索引使用方法)
 
 
 #### InnoDB记录存储结构
@@ -16,11 +19,11 @@ MySQL的索引使用方法
 
 ![InnoDB数据页结构](https://github.com/lanzhiwang/awesome-huzhi/blob/master/MySQL/02_innoDB_data_page_structure.svg)
 
-#### MySQL的索引基础
+#### MySQL索引基础
 
 ![MySQL的索引基础](https://github.com/lanzhiwang/awesome-huzhi/blob/master/MySQL/03_mysql_index_01.svg)
 
-#### MySQL的索引使用方法
+#### MySQL索引使用方法
 
 ![MySQL的索引使用方法](https://github.com/lanzhiwang/awesome-huzhi/blob/master/MySQL/03_mysql_index_02.svg)
 
