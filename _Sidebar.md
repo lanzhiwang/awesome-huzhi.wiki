@@ -82,6 +82,8 @@
 
 	* [TCP/IP协议状态](https://github.com/lanzhiwang/awesome-huzhi/wiki/tcp-ip-status)
 
+	* [代码整洁之道](https://github.com/lanzhiwang/awesome-huzhi/wiki/clean-code)
+
 * JavaScript
 
 * Internet Awesome
