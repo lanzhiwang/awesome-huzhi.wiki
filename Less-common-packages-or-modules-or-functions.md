@@ -2,7 +2,6 @@
 
 - [lxml](https://github.com/lxml/lxml) - 解析大XML文件
 - [APScheduler](https://apscheduler.readthedocs.io/en/latest/) - 一个小巧而强大的Python类库，通过它你可以实现类似Unix系统cronjob类似的定时任务系统
-- [prometheus_client](https://github.com/prometheus/client_python/blob/master/README.md) - Prometheus 是一套开源的系统监控报警框架（[参考](https://www.ibm.com/developerworks/cn/cloud/library/cl-lo-prometheus-getting-started-and-practice/index.html)）
 - [Logbook](https://github.com/getlogbook/logbook) - 日志
 - [maya](https://github.com/kennethreitz/maya) - 日期和时间
 - [delegator](https://github.com/kennethreitz/delegator.py) - 在Python中执行shell命令
