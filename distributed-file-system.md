@@ -1,1 +1,11 @@
-[分布式文件系统选型要考虑的问题](https://www.toutiao.com/a6593316696306483725/?tt_from=mobile_qq&utm_campaign=client_share&timestamp=1538234848&app=news_article&utm_source=mobile_qq&iid=43283142208&utm_medium=toutiao_android&group_id=6593316696306483725)
+* 数据安全 
+需要实现数据冗余，避免数据的单点故障
+
+* 可线性扩展 
+当数据增长到TB、甚至PB以上时，存储方案需要支持可线性扩展
+
+* 存储高可用 
+某个存储服务宕掉时，不影响整体存储方案的可用
+
+* 性能 
+性能达到应用要求
