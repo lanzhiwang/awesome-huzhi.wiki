@@ -9,3 +9,29 @@ Python实现线程安全的方法
 4. 事件
 5. queue 模块
 6. threading.local()
+
+```python
+#!/usr/bin/env python
+# -*- coding: utf-8 -*-
+
+from threading import Thread
+
+request_global = '123'
+request_local = '456'
+
+class MyThread(Thread):
+    def run(self):
+        global request_global
+        request_global = 'abc'
+        request_local = 'def'
+        print 'child thread request: ',request_global  # child thread request:  abc
+        print 'child thread request: ',request_local  # child thread request:  def
+
+mythread = MyThread()
+mythread.start()
+mythread.join()
+
+print 'main thread request: ',request_global  # main thread request:  abc
+print 'main thread request: ',request_local  # main thread request:  456
+
+```
