@@ -15,23 +15,33 @@ Python实现线程安全的方法
 # -*- coding: utf-8 -*-
 
 from threading import Thread
+from werkzeug.local import Local
 
 request_global = '123'
 request_local = '456'
+
+locals = Local()
+locals.request = '789'
 
 class MyThread(Thread):
     def run(self):
         global request_global
         request_global = 'abc'
+
         request_local = 'def'
-        print 'child thread request: ',request_global  # child thread request:  abc
-        print 'child thread request: ',request_local  # child thread request:  def
+
+        locals.request = 'ghi'
+
+        print 'child thread request: ', request_global  # child thread request:  abc
+        print 'child thread request: ', request_local  # child thread request:  def
+        print 'child thread request: ', locals.request  # child thread request:  ghi
 
 mythread = MyThread()
 mythread.start()
 mythread.join()
 
-print 'main thread request: ',request_global  # main thread request:  abc
-print 'main thread request: ',request_local  # main thread request:  456
+print 'main thread request: ', request_global  # main thread request:  abc
+print 'main thread request: ', request_local  # main thread request:  456
+print 'main thread request: ', locals.request  # main thread request:  789
 
 ```
