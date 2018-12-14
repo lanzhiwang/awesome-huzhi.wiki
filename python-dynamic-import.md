@@ -1,7 +1,7 @@
 ## 与模块相关的系统变量
 * sys.path
 * sys.modules
-* __import__
+* \_\_import\_\_
 
 ## 动态导入的方法
 
