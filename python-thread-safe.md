@@ -57,7 +57,6 @@ from threading import local
 
 def f():
     print mydata.__dict__  # {'color': 'red'}
-    print id(mydata)
     items = mydata.__dict__.items()
     print items  # [('color', 'red')]
     items.sort()
@@ -76,7 +75,6 @@ class MyLocal(local):
         return self.number ** 2
 
 mydata = MyLocal(color='red')
-print id(mydata)
 print mydata.number  # 2
 print mydata.color  # red
 del mydata.color
