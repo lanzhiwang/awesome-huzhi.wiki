@@ -95,6 +95,41 @@ print mydata.number  # 2
 # -*- coding: utf-8 -*-
 
 from threading import Thread
+from threading import local
+
+def f():
+    print mydata.__dict__  # {}
+    items = mydata.__dict__.items()
+    print items  # []
+    items.sort()
+    log.append(items)
+    mydata.number = 11
+    log.append(mydata.number)
+
+
+class MyLocal(local):
+    __slots__ = 'number'
+
+mydata = MyLocal()
+mydata.number = 52
+mydata.color = 'blue'
+print mydata.number  # 52
+print mydata.color  # blue
+
+log = []
+thread = Thread(target=f)
+thread.start()
+thread.join()
+print mydata.number  # 11
+del mydata
+```
+
+
+```python
+#!/usr/bin/env python
+# -*- coding: utf-8 -*-
+
+from threading import Thread
 from werkzeug.local import Local
 
 request_global = '123'
