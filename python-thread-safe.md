@@ -20,6 +20,44 @@ from threading import local
 mydata = local()
 
 mydata.number = 42
+print mydata.number  # 42
+print mydata.__dict__  # {'number': 42}
+
+mydata.__dict__.setdefault('widgets', [])
+print mydata.widgets  # []
+
+log = []
+
+def f():
+    print mydata.__dict__  # {}
+    items = mydata.__dict__.items()
+    print items  # []
+    items.sort()
+    log.append(items)
+    mydata.number = 11
+    log.append(mydata.number)
+
+thread = Thread(target=f)
+thread.start()
+thread.join()
+print log  # [[], 11]
+
+print mydata.number  # 42
+
+```
+
+
+
+```python
+#!/usr/bin/env python
+# -*- coding: utf-8 -*-
+
+from threading import Thread
+from threading import local
+
+mydata = local()
+
+mydata.number = 42
 # print mydata.number  # 42
 # print mydata.__dict__  # {'number': 42}
 
