@@ -107,6 +107,8 @@ $ cd /tmp  # 进入要下载文件所在目录
 $ python -m SimpleHTTPServer
 Serving HTTP on 0.0.0.0 port 8000 ...
 
+$ nohup python -m SimpleHTTPServer 1666 &
+
 $ python3 -m http.server  # python3
 ```
 
