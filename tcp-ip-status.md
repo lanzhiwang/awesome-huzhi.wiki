@@ -74,25 +74,27 @@ Socket connection is essentially between two peers (Browser to webserver, a java
 
 Say there is a socket connection established between webserver1 and webserver2. This would be the closing sequence, once the data transfer is done: (From TCP sequence diagram) 
 
-Here I am assuming webserver1 initiates the close of connection. 
-1)   Socket on webserver1 sends a TCP segment with FIN bit (in TCP header) and the socket goes into FIN_WAIT_1 state. 
+#### Here I am assuming webserver1 initiates the close of connection. 
 
-2)  Socket on webserver2 receives the FIN and responds back with ACK to acknowledge the FIN and the socket goes to CLOSE_WAIT state. 
-Now until the application calls the close() on this socket this is going to be in CLOSE_WAIT state. 
+1. Socket on webserver1 sends a TCP segment with FIN bit (in TCP header) and the socket goes into FIN_WAIT_1 state. 
 
-3)  Socket on webserver1 receives the ACK and changes to FIN_WAIT_2 
+2. Socket on webserver2 receives the FIN and responds back with ACK to acknowledge the FIN and the socket goes to CLOSE_WAIT state. 
 
-4)  Socket on webserver2 closes the connection(once the application calls close()) and sends back FIN to its peer to close the connection and changes its state to Last Ack 
+> Now until the application calls the close() on this socket this is going to be in CLOSE_WAIT state. 
 
-5)  Socket on webserver1 receives the FIN and sends back ACK. 
-At this point the socket implementation on webserver1 would start a timer (TIME_WAIT) to handle the scenario where last ACK has been lost and server resends FIN. 
-Now the socket would wait for 2* MSL (Maximum segment lifetime- default is 4mins for solaris & windows) 
+3. Socket on webserver1 receives the ACK and changes to FIN_WAIT_2 
 
-6)  Socket on webserver2 receives the ACK and it moves the connection to closed state 
+4. Socket on webserver2 closes the connection(once the application calls close()) and sends back FIN to its peer to close the connection and changes its state to Last Ack 
 
-7)  After TIME_WAIT is elapsed socket/connection will be closed on webserver1. 
+5. Socket on webserver1 receives the FIN and sends back ACK. 
+> At this point the socket implementation on webserver1 would start a timer (TIME_WAIT) to handle the scenario where last ACK has been lost and server resends FIN.   此时，webserver1上的套接字实现将启动一个计时器（TIME_WAIT）来处理上次ACK丢失且服务器重新发送FIN的情况。
+> Now the socket would wait for 2* MSL (Maximum segment lifetime- default is 4mins for solaris & windows) 
 
-These multiple levels of acknowledgments & retransmits are needed since TCP is a reliable protocol unlike basic UDP 
+6. Socket on webserver2 receives the ACK and it moves the connection to closed state 
+
+7. After TIME_WAIT is elapsed socket/connection will be closed on webserver1. 
+
+These multiple levels of acknowledgments & retransmits are needed since TCP is a reliable protocol unlike basic UDP   由于TCP是与基本UDP不同的可靠协议，因此需要这些多级别的确认和重传
 Here is what the three states mean: 
 
 ESTABLISHED: 
