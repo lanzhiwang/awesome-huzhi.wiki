@@ -7,23 +7,29 @@
 
 # TCP Connection States
 
-Following is a brief explanation of this handshake. In this context the "client" is the peer requesting a connection and the "server" is the peer accepting a connection.
+Following is a brief explanation of this handshake. In this context the "client" is the peer requesting a connection and the "server" is the peer accepting a connection.  以下是此握手的简要说明。
+
 Note that this notation does not reflect Client/Server relationships as an architectural principal. 
 
-Connection Establishment
+#### Connection Establishment  连接建立
 
-The client sends a SYN message which contains the server's port and the client's Initial Sequence Number (ISN) to the server (active open).
-The server sends back its own SYN and ACK (which consists of the client's ISN + 1).
-The Client sends an ACK (which consists of the server's ISN + 1).
+* The client sends a SYN message which contains the server's port and the client's Initial Sequence Number (ISN) to the server (active open).
 
-Connection Tear-down (modified three way handshake).
+* The server sends back its own SYN and ACK (which consists of the client's ISN + 1).
 
-The client sends a FIN (active close). This is a now a half-closed connection. The client no longer sends data, but is still able to receive data from the server. Upon receiving this FIN, the server enters a passive close state.
-The server sends an ACK (which is the clients FIN sequence + 1)
-The server sends its own FIN.
-The client sends an ACK (which is server's FIN sequence + 1). Upon receiving this ACK, the server closes the connection.
+* The Client sends an ACK (which consists of the server's ISN + 1).
 
-A half-closed connection can be used to terminate sending data while sill receiving data. Socket applications can call shutdown with the second argument set to 1 to enter this state.
+#### Connection Tear-down (modified three way handshake).  连接拆除（修改后的三次握手）。
+
+* The client sends a FIN (active close). This is a now a half-closed connection. The client no longer sends data, but is still able to receive data from the server. Upon receiving this FIN, the server enters **a passive close state**.  客户端发送FIN（活动关闭）。 这是一个半封闭的连接。 客户端不再发送数据，但仍能够从服务器接收数据。 收到此FIN后，服务器进入被动关闭状态。
+
+* The server sends an ACK (which is the clients FIN sequence + 1)
+
+* The server sends its own FIN.
+
+* The client sends an ACK (which is server's FIN sequence + 1). Upon receiving this ACK, the server closes the connection.  客户端发送ACK（服务器的FIN序列+ 1）。 收到此ACK后，服务器将关闭连接。
+
+> A half-closed connection can be used to terminate sending data while sill receiving data. Socket applications can call shutdown with the second argument set to 1 to enter this state.
 
 
 State explanations as shown in Netstat:
