@@ -5,7 +5,7 @@
 ### tcp disconnect process
 ![](https://github.com/lanzhiwang/awesome-huzhi/blob/master/images/tcp_disconnect.jpg)
 
-# TCP Connection States
+## TCP Connection States
 
 Following is a brief explanation of this handshake. In this context the "client" is the peer requesting a connection and the "server" is the peer accepting a connection.  以下是此握手的简要说明。
 
@@ -32,32 +32,36 @@ Note that this notation does not reflect Client/Server relationships as an archi
 > A half-closed connection can be used to terminate sending data while sill receiving data. Socket applications can call shutdown with the second argument set to 1 to enter this state.
 
 
-State explanations as shown in Netstat:
-State Explanation
------------- --------------------------------------------------------
+## State explanations as shown in Netstat
 
-SYN_SEND Indicates active open.
+#### State Explanation
 
-SYN_RECEIVED Server just received SYN from the client.
+* LISTEN Server is ready to accept connection.
 
-ESTABLISHED Client received server's SYN and session is established.
+* SYN_SEND Indicates active open.
 
-LISTEN Server is ready to accept connection.
+* SYN_RECEIVED Server just received SYN from the client.
 
-FIN_WAIT_1 Indicates active close.
+* ESTABLISHED Client received server's SYN and session is established.
+
+* FIN_WAIT_1 Indicates active close.
+
+* CLOSE_WAIT Indicates passive close. Server just received first FIN from a client.
 
 TIMED_WAIT Client enters this state after active close.
 
-CLOSE_WAIT Indicates passive close. Server just received first FIN from a client.
+
 
 FIN_WAIT_2 Client just received acknowledgment of its first FIN from the server.
 
 LAST_ACK Server is in this state when it sends its own FIN.
 
 CLOSED Server received ACK from client and connection is closed.
-As an example, consider the following scenario: 
 
-A socket application has been terminated, but Netstat reports the socket in a CLOSE_WAIT state. This could indicate that the client properly closed the connection (FIN has been sent), but the server still has its socket open. This could be the result of one instance (among all threads or processes) of the socket not being closed. 
+
+#### As an example, consider the following scenario: 
+
+A socket application has been terminated, but Netstat reports the socket in a CLOSE_WAIT state. This could indicate that the client properly closed the connection (FIN has been sent), but the server still has its socket open. This could be the result of one instance (among all threads or processes) of the socket not being closed.   套接字应用程序已终止，但Netstat报告该套接字处于CLOSE_WAIT状态。 这可能表明客户端已正确关闭连接（已发送FIN），但服务器仍然打开其套接字。 这可能是套接字未关闭的一个实例（在所有线程或进程中）的结果。
 
 NOTE: It is normal to have a socket in the TIME_WAIT state for a long period of time. The time is specified in RFC793 as twice the Maximum Segment Lifetime (MSL). MSL is specified to be 2 minutes. So, a socket could be in a TIME_WAIT state for as long as 4 minutes. Some systems implement different values (less than 2 minutes) for the MSL. 
 
