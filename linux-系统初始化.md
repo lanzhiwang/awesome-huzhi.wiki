@@ -1,0 +1,70 @@
+## CentOS 系统初始化
+
+```bash
+# 启动网络接口
+$ ifup eth0
+
+# 配置静态IP
+$ ip address
+$ vi /etc/sysconfig/network-scripts/ifcfg-eth0
+TYPE=Ethernet
+PROXY_METHOD=none
+BROWSER_ONLY=no
+#BOOTPROTO=dhcp
+DEFROUTE=yes
+IPV4_FAILURE_FATAL=no
+IPV6INIT=yes
+IPV6_AUTOCONF=yes
+IPV6_DEFROUTE=yes
+IPV6_FAILURE_FATAL=no
+IPV6_ADDR_GEN_MODE=stable-privacy
+NAME=enp0s3
+UUID=03692842-6bda-4a73-b98d-20226c7ec385
+DEVICE=enp0s3
+#ONBOOT=no
+
+#static assignment
+NM_CONTROLLED=no
+BOOTPROTO=static
+ONBOOT=yes
+IPADDR=10.0.2.15
+NETMASK=255.255.255.0
+GATEWAY=10.0.2.2
+
+# 设置 hostname
+$ hostnamectl set-hostname lanzhiwang-centos7
+$ hostnamectl
+
+# 设置 /etc/hosts
+$ vim /etc/hosts
+10.128.128.110  swarm-01
+
+# 设置DNS
+$ vim /etc/resolv.conf
+nameserver 114.114.114.114
+nameserver 1.1.1.1
+
+# 关闭防火墙
+$ service firewalld status
+$ service firewalld stop
+
+# 安装相关 yum 镜像
+$ curl -o /etc/yum.repos.d/CentOS-Aliyun.repo http://mirrors.aliyun.com/repo/Centos-7.repo
+$ yum install https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
+$ yum makecache
+
+# 安装一般工具
+$ yum install -y ntpdate wget vim net-tools unzip zip curl iptables
+
+# 设置时区和同步时间
+$ timedatectl
+$ timedatectl set-timezone Asia/Shanghai
+$ ntpdate ntp1.aliyun.com ntp2.aliyun.com ntp3.aliyun.com ntp4.aliyun.com
+```
+
+## ubuntu 系统初始化
+
+```bash
+# 安装编译工具链
+apt-get -y install build-essential
+```
