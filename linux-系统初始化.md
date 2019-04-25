@@ -52,6 +52,7 @@ $ service firewalld stop
 $ curl -o /etc/yum.repos.d/CentOS-Aliyun.repo http://mirrors.aliyun.com/repo/Centos-7.repo
 $ yum install https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
 $ yum makecache
+$ yum makecache fast
 
 # 安装一般工具
 $ yum install -y ntpdate wget vim net-tools unzip zip curl iptables
