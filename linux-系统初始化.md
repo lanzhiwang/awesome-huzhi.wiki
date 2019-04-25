@@ -61,6 +61,13 @@ $ yum install -y ntpdate wget vim net-tools unzip zip curl iptables
 $ timedatectl
 $ timedatectl set-timezone Asia/Shanghai
 $ ntpdate ntp1.aliyun.com ntp2.aliyun.com ntp3.aliyun.com ntp4.aliyun.com
+
+# 相关指令
+$ systemctl daemon-reload
+$ systemctl enable mariadb.service
+$ systemctl start mariadb.service
+$ systemctl status mariadb.service
+
 ```
 
 ## ubuntu 系统初始化
