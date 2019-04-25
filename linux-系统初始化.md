@@ -56,7 +56,7 @@ $ yum makecache
 $ yum makecache fast
 
 # 安装一般工具
-$ yum install -y ntpdate wget vim net-tools unzip zip curl iptables
+$ yum install -y ntpdate wget vim net-tools unzip zip curl iptables lrzsz
 
 # 设置时区和同步时间
 $ timedatectl
