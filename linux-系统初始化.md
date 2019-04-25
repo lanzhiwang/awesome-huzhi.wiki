@@ -51,6 +51,7 @@ $ service firewalld stop
 # 安装相关 yum 镜像
 $ curl -o /etc/yum.repos.d/CentOS-Aliyun.repo http://mirrors.aliyun.com/repo/Centos-7.repo
 $ yum install https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
+$ yum-config-manager --add-repo https://download.docker.com/linux/centos/docker-ce.repo
 $ yum repolist all
 $ yum makecache
 $ yum makecache fast
