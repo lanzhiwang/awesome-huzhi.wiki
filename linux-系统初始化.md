@@ -48,6 +48,16 @@ nameserver 1.1.1.1
 $ service firewalld status
 $ service firewalld stop
 
+# 
+$ systemctl daemon-reload  # 重载所有修改过的配置文件
+$ systemctl enable docker.service  # 设置开机启动
+$ systemctl disable firewalld.service  # 禁止开机启动
+$ systemctl start docker.service
+$ systemctl status docker.service
+# 
+
+
+
 # 安装相关 yum 镜像
 $ curl -o /etc/yum.repos.d/CentOS-Aliyun.repo http://mirrors.aliyun.com/repo/Centos-7.repo
 $ yum install https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
