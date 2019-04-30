@@ -71,6 +71,7 @@ $ yum makecache fast
 
 # 安装一般工具
 $ yum install -y ntpdate wget vim net-tools unzip zip curl iptables lrzsz tree
+# $ yum install conntrack-tools psmisc nfs-utils jq socat bash-completion rsync ipset ipvsadm
 
 # 设置时区和同步时间
 $ timedatectl
