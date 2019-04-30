@@ -84,6 +84,10 @@ $ systemctl enable mariadb.service
 $ systemctl start mariadb.service
 $ systemctl status mariadb.service
 
+$ groupadd mysql
+$ useradd -g mysql mysql
+$ passwd mysql
+
 ```
 
 ## ubuntu 系统初始化
