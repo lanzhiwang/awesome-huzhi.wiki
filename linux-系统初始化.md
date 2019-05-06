@@ -70,7 +70,7 @@ $ yum makecache
 $ yum makecache fast
 
 # 安装一般工具
-$ yum install -y ntpdate wget vim net-tools unzip zip curl iptables lrzsz tree
+$ yum install -y ntpdate wget vim net-tools unzip zip curl iptables lrzsz tree bind-utils
 # $ yum install conntrack-tools psmisc nfs-utils jq socat bash-completion rsync ipset ipvsadm
 
 # 安装编译工具链
