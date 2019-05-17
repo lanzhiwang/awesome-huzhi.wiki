@@ -56,8 +56,6 @@ $ systemctl start docker.service
 $ systemctl status docker.service
 # 
 
-
-
 # 安装相关 yum 镜像
 $ curl -o /etc/yum.repos.d/CentOS-Aliyun.repo http://mirrors.aliyun.com/repo/Centos-7.repo
 $ yum install -y https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
@@ -69,7 +67,7 @@ $ yum repolist all
 $ yum makecache
 $ yum makecache fast
 
-# update 与 upgrade 的区别
+# update 与 upgrade 的区别 ( https://github.com/lanzhiwang/awesome-huzhi/wiki/yum-update-upgrade-difference )
 $ yum update
 $ yum upgrade # == yum --obsoletes=true update
 
