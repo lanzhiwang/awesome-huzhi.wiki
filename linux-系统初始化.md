@@ -77,6 +77,10 @@ $ yum install -y ntpdate wget vim net-tools unzip zip curl iptables lrzsz tree b
 
 # 安装编译工具链
 $ yum groupinstall "Development Tools"
+$ ./configure
+$ make
+$ make install
+$ make distclean
 
 # 设置时区和同步时间
 $ timedatectl
