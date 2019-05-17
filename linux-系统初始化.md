@@ -69,6 +69,10 @@ $ yum repolist all
 $ yum makecache
 $ yum makecache fast
 
+# update 与 upgrade 的区别
+$ yum update
+$ yum upgrade # == yum --obsoletes=true update
+
 # 安装一般工具
 $ yum install -y ntpdate wget vim net-tools unzip zip curl iptables lrzsz tree bind-utils
 # $ yum install conntrack-tools psmisc nfs-utils jq socat bash-completion rsync ipset ipvsadm
