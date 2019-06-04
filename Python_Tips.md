@@ -110,6 +110,8 @@ Serving HTTP on 0.0.0.0 port 8000 ...
 $ nohup python -m SimpleHTTPServer 1666 &
 
 $ python3 -m http.server  # python3
+
+wget 10.1.36.27:8000/backup-2019_05_24.zip -O backup-2019_05_24.zip
 ```
 
 ### 将字符串转为json
