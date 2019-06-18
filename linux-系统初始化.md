@@ -102,6 +102,8 @@ $ passwd mysql
 ## ubuntu 系统初始化
 
 ```bash
+apt-get update
+
 # 安装编译工具链
 apt-get -y install build-essential
 ```
