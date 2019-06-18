@@ -103,6 +103,8 @@ $ passwd mysql
 
 ```bash
 apt-get update
+apt-cache search openjdk | grep openjdk
+apt-get install openjdk-8-jdk
 
 # 安装编译工具链
 apt-get -y install build-essential
