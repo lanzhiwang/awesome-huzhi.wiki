@@ -50,6 +50,7 @@ $ service firewalld stop
 
 # 关闭 selinux
 $ setenforce 0
+$ getenforce
 
 $ vim /etc/sysconfig/selinux
 SELINUX=disabled
