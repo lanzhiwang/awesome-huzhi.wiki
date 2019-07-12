@@ -48,6 +48,12 @@ nameserver 1.1.1.1
 $ service firewalld status
 $ service firewalld stop
 
+# 关闭 selinux
+$ setenforce 0
+
+$ vim /etc/sysconfig/selinux
+SELINUX=disabled
+
 # 
 $ systemctl daemon-reload  # 重载所有修改过的配置文件
 $ systemctl enable docker.service  # 设置开机启动
