@@ -90,6 +90,10 @@ $ make
 $ make install
 $ make distclean
 
+# 查询安装包，以 ip 命令为例
+$ yum whatprovides ip
+iproute-4.11.0-25.el7.x86_64 : Advanced IP routing and network device configuration tools
+
 # 设置时区和同步时间
 $ timedatectl
 $ timedatectl set-timezone Asia/Shanghai
