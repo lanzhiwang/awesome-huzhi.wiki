@@ -1,3 +1,13 @@
+- [json](#json)
+- [To preserve order](#to-preserve-order)
+- [Read File](#read-file)
+- [Write to File](#write-to-file)
+- [Pickle](#pickle)
+- [Read Object from File](#read-object-from-file)
+- [Write Object to File]()#write-object-to-file
+- [marshal](#marshal)
+- [shelve](#shelve)
+
 ## JSON
 
 ```
@@ -6,7 +16,7 @@ import json
 <object> = json.loads(<str>)
 ```
 
-#### To preserve order:
+### To preserve order:
 
 ```
 from collections import OrderedDict
@@ -56,15 +66,4 @@ def write_to_pickle_file(filename, an_object):
 ## marshal
 
 ## shelve
-
-
-
-## Python 对象序列化相关模块
-1. marshal
-2. pickle
-3. shelve
-
-[参考1](https://segmentfault.com/a/1190000002493548)
-
-[参考2](https://www.cnblogs.com/yyds/p/6563608.html)
 
