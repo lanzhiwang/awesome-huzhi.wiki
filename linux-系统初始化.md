@@ -33,6 +33,7 @@ GATEWAY=10.0.2.2
 
 # 设置 hostname
 $ hostnamectl set-hostname lanzhiwang-centos7
+$ exec bash -l
 $ hostnamectl
 
 # 设置 /etc/hosts
