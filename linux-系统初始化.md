@@ -105,6 +105,13 @@ $ ntpdate ntp1.aliyun.com ntp2.aliyun.com ntp3.aliyun.com ntp4.aliyun.com
 
 $ echo "*/10  *  *  *  * root ntpdate ntp1.aliyun.com ntp2.aliyun.com ntp3.aliyun.com ntp4.aliyun.com" >> /etc/crontab
 
+# 禁用 swap
+sudo swapoff -a
+# 启用 swap
+sudo swapon -a
+# 永久禁用 swap 
+/etc/fstab
+
 # 相关指令
 $ systemctl daemon-reload
 $ systemctl enable mariadb.service
