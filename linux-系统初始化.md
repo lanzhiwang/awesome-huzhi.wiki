@@ -103,6 +103,8 @@ $ timedatectl
 $ timedatectl set-timezone Asia/Shanghai
 $ ntpdate ntp1.aliyun.com ntp2.aliyun.com ntp3.aliyun.com ntp4.aliyun.com
 
+$ echo "*/10  *  *  *  * root ntpdate ntp1.aliyun.com ntp2.aliyun.com ntp3.aliyun.com ntp4.aliyun.com" >> /etc/crontab
+
 # 相关指令
 $ systemctl daemon-reload
 $ systemctl enable mariadb.service
