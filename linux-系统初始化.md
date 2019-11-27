@@ -58,6 +58,8 @@ $ getenforce
 $ vim /etc/sysconfig/selinux
 SELINUX=disabled
 
+$ sed -i "s#SELINUX=enforcing#SELINUX=disabled#g" /etc/sysconfig/selinux
+
 # 
 $ systemctl daemon-reload  # 重载所有修改过的配置文件
 $ systemctl enable docker.service  # 设置开机启动
