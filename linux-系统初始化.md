@@ -76,6 +76,7 @@ $ yum-config-manager --add-repo https://download.docker.com/linux/centos/docker-
 $ yum-config-manager --disable mysql80-community
 $ yum-config-manager --enable mysql57-community
 $ yum repolist all
+$ yum clean all
 $ yum makecache
 $ yum makecache fast
 
