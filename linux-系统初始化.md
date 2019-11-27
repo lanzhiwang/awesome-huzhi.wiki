@@ -48,6 +48,7 @@ nameserver 1.1.1.1
 # 关闭防火墙
 $ service firewalld status
 $ service firewalld stop
+$ systemctl disable firewalld.service
 
 # 关闭 selinux
 $ setenforce 0  # 临时关闭 selinux
