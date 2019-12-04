@@ -40,10 +40,14 @@ $ hostnamectl
 $ vim /etc/hosts
 10.128.128.110  swarm-01
 
+echo '127.0.0.1   huzhi-code' >> /etc/hosts
+
 # 设置DNS
 $ vim /etc/resolv.conf
 nameserver 114.114.114.114
 nameserver 1.1.1.1
+
+echo 'nameserver 114.114.114.114' >> /etc/resolv.conf
 
 # 关闭防火墙
 $ service firewalld status
