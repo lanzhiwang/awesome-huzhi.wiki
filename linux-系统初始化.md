@@ -166,6 +166,11 @@ mysql> flush privileges;
 ## ubuntu 系统初始化
 
 ```bash
+# root 默认密码为空
+设置 root 密码
+passwd
+
+
 apt-get update
 apt-cache search openjdk | grep openjdk
 apt-get install openjdk-8-jdk
