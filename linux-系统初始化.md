@@ -170,13 +170,17 @@ mysql> flush privileges;
 设置 root 密码
 passwd
 
+???
+1、ubuntu 网络配置
 
 apt-get update
 apt-cache search openjdk | grep openjdk
 apt-get install openjdk-8-jdk
 
-apt-get install vim tree
+apt-get install vim tree ntpdate
 
 # 安装编译工具链
-apt-get -y install build-essential
+# apt-get -y install build-essential
+# apt-get -y install gcc
+
 ```
