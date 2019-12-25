@@ -174,6 +174,8 @@ passwd
 ???
 1、ubuntu 网络配置
 
+
+# https://linux.cn/article-10456-1.html
 apt-get update
 apt-cache search openjdk | grep openjdk
 apt-get install openjdk-8-jdk
