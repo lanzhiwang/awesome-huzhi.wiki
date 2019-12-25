@@ -73,6 +73,7 @@ $ systemctl status docker.service
 # 
 
 # 安装相关 yum 镜像
+# https://wiki.centos.org/zh/AdditionalResources/Repositories
 $ curl -o /etc/yum.repos.d/CentOS-Aliyun.repo http://mirrors.aliyun.com/repo/Centos-7.repo
 $ yum install -y https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
 $ yum localinstall mysql80-community-release-el7-3.noarch.rpm
