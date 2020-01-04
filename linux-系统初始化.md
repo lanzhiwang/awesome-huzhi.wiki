@@ -287,3 +287,13 @@ root@ubuntu-desktop-01:~# dpkg -L sublime-text
 root@ubuntu-desktop-01:~#
 
 ```
+
+## alpine
+
+```bash
+# 软件包管理器
+apk
+
+```
+
+
