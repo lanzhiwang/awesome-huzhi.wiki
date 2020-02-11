@@ -1,1 +1,1 @@
-tcp的半连接与完全连接队列
+[tcp的半连接与完全连接队列](https://blog.csdn.net/varyall/article/details/79680642)
