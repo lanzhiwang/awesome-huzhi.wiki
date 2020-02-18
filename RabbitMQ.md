@@ -1,4 +1,13 @@
-1. 为什么不直接使用 TCP 连接发送 AMQP 命令，而要使用信道？
+### 参考
+
+《RabbitMQ实战  高效部署分布式消息队列》
 
 ### RabbitMQ 图示
-![](https://github.com/lanzhiwang/awesome-huzhi/blob/master/images/rabbitmq.jpg)
+
+![](https://github.com/lanzhiwang/awesome-huzhi/blob/master/images/rabbitmq_01.jpeg)
+
+![](https://github.com/lanzhiwang/awesome-huzhi/blob/master/images/rabbitmq_02.jpeg)
+
+![](https://github.com/lanzhiwang/awesome-huzhi/blob/master/images/rabbitmq_03.jpeg)
+
+![](https://github.com/lanzhiwang/awesome-huzhi/blob/master/images/rabbitmq_04.jpeg)
